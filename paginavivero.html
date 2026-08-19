@@ -1,0 +1,1372 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- Configuración Básica -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vivero Río Colorado | Plantas Ornamentales en Chanchamayo</title>
+    <meta name="description" content="Catálogo e-commerce de plantas ornamentales tropicales, suculentas y palmeras del Vivero Río Colorado. Envíos exclusivos a Chanchamayo y Río Colorado.">
+    <meta name="keywords" content="Vivero Rio Colorado, plantas Chanchamayo, plantas Rio Colorado, plantas ornamentales Junin Peru, comprar suculentas, palmeras">
+
+    <!-- Open Graph / SEO Social (Metaetiquetas para WhatsApp, Facebook e Instagram) -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Vivero Río Colorado | Plantas Ornamentales">
+    <meta property="og:description" content="Envíos exclusivos a Chanchamayo y Río Colorado. Explora nuestro catálogo con 21 especies tropicales, suculentas y palmeras.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1485955900006-10f4d324d411?auto=format&fit=crop&w=1200&q=80">
+    <meta property="og:locale" content="es_PE">
+
+    <!-- Tipografía Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        /* ==========================================================================
+           VARIABLES Y ESTILOS BASE (Clean Design System)
+           ========================================================================== */
+        :root {
+            --bg-general: #F8F9F5;
+            --primary: #1B3B2B;
+            --secondary: #2E6F40;
+            --accent: #D97706;
+            --surface: #FFFFFF;
+            --card-subtle: #EFF2EB;
+            --text-main: #1A2E22;
+            --text-muted: #556B5D;
+            --border: #E2E8DC;
+            --radius-lg: 16px;
+            --radius-md: 10px;
+            --radius-sm: 6px;
+            --shadow-sm: 0 2px 8px rgba(27, 59, 43, 0.05);
+            --shadow-hover: 0 8px 24px rgba(27, 59, 43, 0.12);
+            --transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+            background-color: var(--bg-general);
+            color: var(--text-main);
+            line-height: 1.5;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        /* ==========================================================================
+           RESTRICCIÓN GEOGRÁFICA & BANNERS
+           ========================================================================== */
+        .top-bar {
+            background-color: var(--primary);
+            color: #FFFFFF;
+            padding: 8px 16px;
+            font-size: 0.85rem;
+            font-weight: 500;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        }
+
+        .top-bar strong {
+            color: #A7F3D0;
+        }
+
+        /* ==========================================================================
+           HEADER Y NAVEGACIÓN
+           ========================================================================== */
+        header {
+            background-color: var(--surface);
+            border-bottom: 1px solid var(--border);
+            padding: 16px 24px;
+        }
+
+        .header-container {
+            max-width: 1280px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+
+        .brand-logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .brand-logo .icon {
+            font-size: 2rem;
+            background: var(--card-subtle);
+            width: 48px;
+            height: 48px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: var(--radius-md);
+        }
+
+        .brand-logo h1 {
+            font-size: 1.4rem;
+            font-weight: 800;
+            color: var(--primary);
+            line-height: 1.1;
+        }
+
+        .brand-logo p {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            font-weight: 500;
+        }
+
+        .header-actions {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .btn-social {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 8px 14px;
+            border-radius: var(--radius-md);
+            font-size: 0.85rem;
+            font-weight: 600;
+            transition: var(--transition);
+        }
+
+        .btn-instagram {
+            background-color: #E1306C;
+            color: #FFFFFF;
+        }
+
+        .btn-instagram:hover {
+            background-color: #C13584;
+            transform: translateY(-2px);
+        }
+
+        .btn-maps {
+            background-color: var(--card-subtle);
+            color: var(--primary);
+            border: 1px solid var(--border);
+        }
+
+        .btn-maps:hover {
+            background-color: var(--border);
+        }
+
+        /* ==========================================================================
+           SECCIÓN HERO & CONTROLES DE BÚSQUEDA
+           ========================================================================== */
+        .hero {
+            max-width: 1280px;
+            margin: 24px auto 0;
+            padding: 0 24px;
+        }
+
+        .search-filter-box {
+            background-color: var(--surface);
+            padding: 24px;
+            border-radius: var(--radius-lg);
+            border: 1px solid var(--border);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .search-bar {
+            display: flex;
+            gap: 12px;
+            margin-bottom: 16px;
+        }
+
+        .search-input {
+            flex: 1;
+            padding: 12px 18px;
+            border: 1px solid var(--border);
+            border-radius: var(--radius-md);
+            font-size: 0.95rem;
+            outline: none;
+            background-color: var(--bg-general);
+            transition: var(--transition);
+        }
+
+        .search-input:focus {
+            border-color: var(--secondary);
+            background-color: var(--surface);
+            box-shadow: 0 0 0 3px rgba(46, 111, 64, 0.15);
+        }
+
+        /* Chips de Categorías */
+        .chips-wrapper {
+            display: flex;
+            gap: 8px;
+            overflow-x: auto;
+            padding-bottom: 6px;
+            scrollbar-width: thin;
+        }
+
+        .chip {
+            padding: 8px 16px;
+            background-color: var(--card-subtle);
+            color: var(--text-muted);
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            cursor: pointer;
+            white-space: nowrap;
+            transition: var(--transition);
+        }
+
+        .chip:hover, .chip.active {
+            background-color: var(--primary);
+            color: #FFFFFF;
+            border-color: var(--primary);
+        }
+
+        /* ==========================================================================
+           QUIZ INTERACTIVO
+           ========================================================================== */
+        .quiz-card {
+            margin-top: 16px;
+            background: linear-gradient(135deg, #1B3B2B 0%, #2E6F40 100%);
+            color: #FFFFFF;
+            padding: 16px 20px;
+            border-radius: var(--radius-md);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .quiz-info h3 { font-size: 1rem; font-weight: 700; }
+        .quiz-info p { font-size: 0.85rem; opacity: 0.9; }
+
+        .quiz-controls {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .quiz-select {
+            padding: 6px 12px;
+            border-radius: var(--radius-sm);
+            border: none;
+            font-size: 0.85rem;
+            font-weight: 500;
+            background-color: #FFFFFF;
+            color: var(--text-main);
+            outline: none;
+        }
+
+        /* ==========================================================================
+           BENTO GRID & TARJETAS DE PRODUCTO
+           ========================================================================== */
+        .catalog-container {
+            max-width: 1280px;
+            margin: 32px auto 48px;
+            padding: 0 24px;
+        }
+
+        .bento-grid {
+            display: grid;
+            grid-template-columns: repeat(1, 1fr);
+            gap: 24px;
+        }
+
+        @media (min-width: 640px) {
+            .bento-grid { grid-template-columns: repeat(2, 1fr); }
+        }
+
+        @media (min-width: 1024px) {
+            .bento-grid { grid-template-columns: repeat(3, 1fr); }
+        }
+
+        @media (min-width: 1280px) {
+            .bento-grid { grid-template-columns: repeat(4, 1fr); }
+        }
+
+        .bento-card {
+            background-color: var(--surface);
+            border-radius: var(--radius-lg);
+            border: 1px solid var(--border);
+            overflow: hidden;
+            box-shadow: var(--shadow-sm);
+            display: flex;
+            flex-direction: column;
+            transition: var(--transition);
+            position: relative;
+        }
+
+        .bento-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-hover);
+            border-color: var(--secondary);
+        }
+
+        /* Apartado de Imagen */
+        .card-image-wrapper {
+            position: relative;
+            width: 100%;
+            height: 220px;
+            background-color: var(--card-subtle);
+            overflow: hidden;
+        }
+
+        .card-image-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .bento-card:hover .card-image-wrapper img {
+            transform: scale(1.05);
+        }
+
+        .badge-tag {
+            position: absolute;
+            top: 12px;
+            left: 12px;
+            background-color: rgba(27, 59, 43, 0.85);
+            backdrop-filter: blur(4px);
+            color: #FFFFFF;
+            padding: 4px 10px;
+            border-radius: 12px;
+            font-size: 0.75rem;
+            font-weight: 600;
+        }
+
+        .btn-ar-sim {
+            position: absolute;
+            top: 12px;
+            right: 12px;
+            background: rgba(255, 255, 255, 0.9);
+            border: none;
+            border-radius: 50%;
+            width: 32px;
+            height: 32px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            font-size: 0.85rem;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        /* Cuerpo de la Tarjeta */
+        .card-body {
+            padding: 16px;
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+        }
+
+        .plant-title {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--primary);
+            line-height: 1.2;
+            margin-bottom: 2px;
+        }
+
+        .plant-scientific {
+            font-size: 0.8rem;
+            font-style: italic;
+            color: var(--text-muted);
+            margin-bottom: 12px;
+        }
+
+        /* Módulos de Micro-datos */
+        .spec-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 6px;
+            margin-bottom: 16px;
+        }
+
+        .spec-box {
+            background-color: var(--card-subtle);
+            padding: 6px 8px;
+            border-radius: var(--radius-sm);
+            font-size: 0.75rem;
+            color: var(--text-main);
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+
+        .spec-box span {
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        /* Sección de Precio y Acciones */
+        .card-footer-action {
+            margin-top: auto;
+            padding-top: 12px;
+            border-top: 1px dashed var(--border);
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .price-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .price-label {
+            font-size: 0.75rem;
+            color: var(--text-muted);
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+
+        .price-val {
+            font-size: 1.2rem;
+            font-weight: 800;
+            color: var(--primary);
+        }
+
+        .variant-select {
+            width: 100%;
+            padding: 6px 10px;
+            border: 1px solid var(--border);
+            border-radius: var(--radius-sm);
+            font-size: 0.8rem;
+            background-color: var(--bg-general);
+            outline: none;
+            color: var(--text-main);
+        }
+
+        .btn-group-card {
+            display: flex;
+            gap: 6px;
+        }
+
+        .btn-card {
+            flex: 1;
+            padding: 8px 10px;
+            border-radius: var(--radius-md);
+            font-size: 0.8rem;
+            font-weight: 700;
+            border: none;
+            cursor: pointer;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 4px;
+        }
+
+        .btn-buy {
+            background-color: var(--primary);
+            color: #FFFFFF;
+        }
+
+        .btn-buy:hover {
+            background-color: var(--secondary);
+        }
+
+        .btn-quick-wa {
+            background-color: #25D366;
+            color: #FFFFFF;
+        }
+
+        .btn-quick-wa:hover {
+            background-color: #128C7E;
+        }
+
+        /* ==========================================================================
+           MODAL DE CHECKOUT EXPRESS
+           ========================================================================== */
+        .modal-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(15, 30, 22, 0.6);
+            backdrop-filter: blur(4px);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            z-index: 1000;
+            padding: 16px;
+        }
+
+        .modal-overlay.active {
+            display: flex;
+        }
+
+        .modal-card {
+            background-color: var(--surface);
+            border-radius: var(--radius-lg);
+            max-width: 480px;
+            width: 100%;
+            padding: 24px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+            position: relative;
+            animation: modalIn 0.25s ease-out;
+        }
+
+        @keyframes modalIn {
+            from { opacity: 0; transform: translateY(12px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .modal-close {
+            position: absolute;
+            top: 16px;
+            right: 16px;
+            background: none;
+            border: none;
+            font-size: 1.2rem;
+            cursor: pointer;
+            color: var(--text-muted);
+        }
+
+        .modal-header h2 {
+            font-size: 1.25rem;
+            color: var(--primary);
+            margin-bottom: 4px;
+        }
+
+        .modal-header p {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            margin-bottom: 16px;
+        }
+
+        .summary-box {
+            background-color: var(--card-subtle);
+            padding: 12px;
+            border-radius: var(--radius-md);
+            margin-bottom: 16px;
+            border: 1px solid var(--border);
+        }
+
+        .summary-box h4 { font-size: 0.9rem; color: var(--primary); }
+        .summary-box p { font-size: 0.85rem; color: var(--text-muted); }
+
+        .form-group {
+            margin-bottom: 12px;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: var(--text-main);
+            margin-bottom: 4px;
+        }
+
+        .form-input {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid var(--border);
+            border-radius: var(--radius-sm);
+            font-size: 0.85rem;
+            outline: none;
+        }
+
+        .form-input:focus {
+            border-color: var(--secondary);
+        }
+
+        .btn-submit-wa {
+            width: 100%;
+            padding: 12px;
+            background-color: #25D366;
+            color: #FFFFFF;
+            border: none;
+            border-radius: var(--radius-md);
+            font-size: 0.95rem;
+            font-weight: 700;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            margin-top: 8px;
+            transition: var(--transition);
+        }
+
+        .btn-submit-wa:hover {
+            background-color: #128C7E;
+        }
+
+        /* ==========================================================================
+           FOOTER
+           ========================================================================== */
+        footer {
+            background-color: var(--primary);
+            color: #FFFFFF;
+            padding: 40px 24px 24px;
+            margin-top: 60px;
+        }
+
+        .footer-container {
+            max-width: 1280px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(1, 1fr);
+            gap: 32px;
+        }
+
+        @media (min-width: 768px) {
+            .footer-container { grid-template-columns: repeat(3, 1fr); }
+        }
+
+        .footer-col h3 { font-size: 1.1rem; font-weight: 700; margin-bottom: 12px; color: #A7F3D0; }
+        .footer-col p { font-size: 0.85rem; opacity: 0.8; margin-bottom: 8px; }
+
+        .footer-bottom {
+            max-width: 1280px;
+            margin: 32px auto 0;
+            padding-top: 24px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            text-align: center;
+            font-size: 0.8rem;
+            opacity: 0.7;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Bar de Cobertura Geográfica -->
+    <div class="top-bar">
+        📍 <strong>Vivero Río Colorado</strong> | Envíos exclusivos a <strong>Chanchamayo</strong> y <strong>Río Colorado</strong>. Pedidos: 931014813
+    </div>
+
+    <!-- Header Principal -->
+    <header>
+        <div class="header-container">
+            <div class="brand-logo">
+                <div class="icon">🪴</div>
+                <div>
+                    <h1>Vivero Río Colorado</h1>
+                    <p>Plantas Ornamentales & Tropicales</p>
+                </div>
+            </div>
+            <div class="header-actions">
+                <a href="https://www.instagram.com/fernando_medina777/" target="_blank" class="btn-social btn-instagram">
+                    <span>📷</span> Instagram
+                </a>
+                <a href="https://maps.google.com/?q=-10.96568864536098,-75.2959730382452" target="_blank" class="btn-social btn-maps">
+                    <span>📍</span> Ubicación
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero / Buscador & Filtros -->
+    <section class="hero">
+        <div class="search-filter-box">
+            <div class="search-bar">
+                <input type="text" id="searchInput" class="search-input" placeholder="Buscar por nombre común o científico (ej. Aglaonema, Monstera)...">
+            </div>
+            
+            <div class="chips-wrapper" id="categoryChips">
+                <button class="chip active" data-filter="all">Todas las plantas</button>
+                <button class="chip" data-filter="Follaje Tropical">Follaje Tropical</button>
+                <button class="chip" data-filter="Palmeras">Palmeras</button>
+                <button class="chip" data-filter="Suculentas y Cactus">Suculentas y Cactus</button>
+                <button class="chip" data-filter="Con Flores">Con Flores</button>
+                <button class="chip" data-filter="Pet Friendly">Pet Friendly ✅</button>
+            </div>
+
+            <!-- Quiz Interactivo Express -->
+            <div class="quiz-card">
+                <div class="quiz-info">
+                    <h3>¿Buscas tu planta ideal?</h3>
+                    <p>Filtra rápidamente según las condiciones de tu espacio</p>
+                </div>
+                <div class="quiz-controls">
+                    <select id="quizLight" class="quiz-select">
+                        <option value="all">Cualquier Luz</option>
+                        <option value="Sombra">Sombra / Luz Indirecta</option>
+                        <option value="Sol">Sol Directo</option>
+                    </select>
+                    <select id="quizPet" class="quiz-select">
+                        <option value="all">Mascotas (Todas)</option>
+                        <option value="yes">Apta Mascotas ✅</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Catálogo Bento Grid -->
+    <main class="catalog-container">
+        <div class="bento-grid" id="bentoGrid">
+            <!-- Las tarjetas de productos se renderizarán dinámicamente desde JS -->
+        </div>
+    </main>
+
+    <!-- Modal Checkout Express (1 Paso) -->
+    <div class="modal-overlay" id="checkoutModal">
+        <div class="modal-card">
+            <button class="modal-close" id="closeModal">&times;</button>
+            <div class="modal-header">
+                <h2>Completar Pedido Express</h2>
+                <p>Sin registros obligatorios. Despacho directo a Chanchamayo o Río Colorado.</p>
+            </div>
+
+            <div class="summary-box">
+                <h4 id="modalPlantTitle">Especie Seleccionada</h4>
+                <p id="modalPlantDetails">Precio: S/ 0.00</p>
+            </div>
+
+            <form id="orderForm">
+                <div class="form-group">
+                    <label for="clientName">Nombre y Apellidos:</label>
+                    <input type="text" id="clientName" class="form-input" placeholder="Ej. Ana Torres" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="clientAddress">Dirección de Entrega (Chanchamayo / Río Colorado):</label>
+                    <input type="text" id="clientAddress" class="form-input" placeholder="Ej. Av. Circunvalación 123" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="paymentMethod">Método de Pago:</label>
+                    <select id="paymentMethod" class="form-input">
+                        <option value="Yape (931014813)">Yape al 931014813</option>
+                        <option value="Transferencia CCI">Transferencia Bancaria / CCI</option>
+                        <option value="Pago contra entrega">Pago Contra Entrega</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn-submit-wa">
+                    <span>📲</span> Enviar Pedido a WhatsApp
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3>Vivero Río Colorado</h3>
+                <p>Especialistas en producción y aclimatación de plantas ornamentales tropicales, cícadas y palmeras.</p>
+                <p>📍 Río Colorado, Chanchamayo, Junín - Perú</p>
+            </div>
+            <div class="footer-col">
+                <h3>Atención al Cliente</h3>
+                <p>📞 WhatsApp: 931014813</p>
+                <p>🚚 Cobertura: Envíos directos a Chanchamayo y Río Colorado.</p>
+                <p>⏰ Horario: Lunes a Sábado de 7:00 am - 6:00 pm</p>
+            </div>
+            <div class="footer-col">
+                <h3>Síguenos</h3>
+                <p><a href="https://www.instagram.com/fernando_medina777/" target="_blank">📷 Instagram Oficial (@fernando_medina777)</a></p>
+                <p><a href="https://maps.google.com/?q=-10.96568864536098,-75.2959730382452" target="_blank">📍 Ver ubicación en Google Maps</a></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 Vivero Río Colorado. Todos los derechos reservados.
+        </div>
+    </footer>
+
+    <!-- Script Principal con Base de Datos e Interacción Vanilla JS -->
+    <script>
+        // ==========================================================================
+        // BASE DE DATOS COMPLETA DE LAS 21 ESPECIES
+        // ==========================================================================
+        const plantDatabase = [
+            // --- Araceae ---
+            {
+                id: 1,
+                icon: "🪴",
+                commonName: "Aglaonema verde",
+                scientificName: "Aglaonema commutatum",
+                category: "Follaje Tropical",
+                light: "Indirecta media",
+                water: "1 a 2 veces/sem",
+                climate: "18 °C a 28 °C",
+                petFriendly: false,
+                petText: "🚫 NO",
+                prices: [{ name: "Estándar", price: 12 }],
+                img: "https://images.unsplash.com/photo-1614594975525-e45190c55d0b?auto=format&fit=crop&w=600&q=80"
+            },
+            {
+                id: 2,
+                icon: "🪴",
+                commonName: "Aglaonema Nieve / Blanca",
+                scientificName: "Aglaonema 'Snow White'",
+                category: "Follaje Tropical",
+                light: "Indirecta brillante",
+                water: "1 a 2 veces/sem",
+                climate: "Cálido húmedo",
+                petFriendly: false,
+                petText: "🚫 NO",
+                prices: [{ name: "Estándar", price: 12 }],
+                img: "https://images.unsplash.com/photo-1600411833196-7c1f6b1a8b90?auto=format&fit=crop&w=600&q=80"
+            },
+            {
+                id: 3,
+                icon: "🪴",
+                commonName: "Aglaonema Roja",
+                scientificName: "Aglaonema 'Lychee Red'",
+                category: "Follaje Tropical",
+                light: "Indirecta brillante",
+                water: "1 a 2 veces/sem",
+                climate: "Ceja de selva",
+                petFriendly: false,
+                petText: "🚫 NO",
+                prices: [{ name: "Estándar", price: 15 }],
+                img: "https://images.unsplash.com/photo-1620121692029-d088224ddc74?auto=format&fit=crop&w=600&q=80"
+            },
+            {
+                id: 4,
+                icon: "🪴",
+                commonName: "Diefenbaquia / Amoena",
+                scientificName: "Dieffenbachia spp.",
+                category: "Follaje Tropical",
+                light: "Indirecta o sombra",
+                water: "1 a 2 veces/sem",
+                climate: "18 °C a 30 °C",
+                petFriendly: false,
+                petText: "🚫 NO",
+                prices: [{ name: "Estándar", price: 20 }],
+                img: "https://images.unsplash.com/photo-1598880940371-c756e015fea1?auto=format&fit=crop&w=600&q=80"
+            },
+            {
+                id: 5,
+                icon: "🪴",
+                commonName: "Filodendro Plowmanii",
+                scientificName: "Philodendron plowmanii",
+                category: "Follaje Tropical",
+                light: "Filtro bajo dosel",
+                water: "2 veces/semana",
+                climate: "20 °C a 28 °C",
+                petFriendly: false,
+                petText: "🚫 NO",
+                prices: [{ name: "Estándar", price: 20 }],
+                img: "https://images.unsplash.com/photo-1617173944883-6ffbd35d584d?auto=format&fit=crop&w=600&q=80"
+            },
+            {
+                id: 6,
+                icon: "🌺",
+                commonName: "Anturio",
+                scientificName: "Anthurium spp.",
+                category: "Con Flores",
+                light: "Indirecta abundante",
+                water: "2 veces/semana",
+                climate: "18 °C a 28 °C",
+                petFriendly: false,
+                petText: "🚫 NO",
+                prices: [
+                    { name: "Variedad Rojo", price: 20 },
+                    { name: "Variedad Rosado", price: 20 },
+                    { name: "Variedad Blanco", price: 20 }
+                ],
+                img: "https://images.unsplash.com/photo-1593691509543-c55fb32e7355?auto=format&fit=crop&w=600&q=80"
+            },
+            {
+                id: 7,
+                icon: "🪴",
+                commonName: "Cuna de Moisés / Espatifilo",
+                scientificName: "Spathiphyllum spp.",
+                category: "Con Flores",
+                light: "Sombra o luz baja",
+                water: "2 a 3 veces/sem",
+                climate: "18 °C a 26 °C",
+                petFriendly: false,
+                petText: "🚫 NO",
+                prices: [
+                    { name: "Individual", price: 4 },
+                    { name: "Mediana", price: 12 },
+                    { name: "Arreglo", price: 25 }
+                ],
+                img: "https://images.unsplash.com/photo-1593691509543-c55fb32e7355?auto=format&fit=crop&w=600&q=80"
+            },
+            {
+                id: 8,
+                icon: "🪴",
+                commonName: "Costilla de Adán / Monstera",
+                scientificName: "Monstera deliciosa",
+                category: "Follaje Tropical",
+                light: "Indirecta / Sombra",
+                water: "1 a 2 veces/sem",
+                climate: "18 °C a 30 °C",
+                petFriendly: false,
+                petText: "🚫 NO",
+                prices: [{ name: "Estándar", price: 25 }],
+                img: "https://images.unsplash.com/photo-1614594975525-e45190c55d0b?auto=format&fit=crop&w=600&q=80"
+            },
+
+            // --- Arecaceae ---
+            {
+                id: 9,
+                icon: "🌴",
+                commonName: "Palmera Pindó / Licual",
+                scientificName: "Syagrus romanzoffiana",
+                category: "Palmeras",
+                light: "Pleno sol",
+                water: "1 a 2 veces/sem",
+                climate: "Muy adaptable",
+                petFriendly: true,
+                petText: "✅ SÍ",
+                prices: [
+                    { name: "1.00m - 1.30m", price: 35 },
+                    { name: "1.60m - 2.00m", price: 50 }
+                ],
+                img: "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=600&q=80"
+            },
+            {
+                id: 10,
+                icon: "🌴",
+                commonName: "Palmera Hawaiana",
+                scientificName: "Brighamia insignis",
+                category: "Palmeras",
+                light: "Sol filtrado",
+                water: "1 vez/semana",
+                climate: "20 °C a 28 °C",
+                petFriendly: true,
+                petText: "✅ SÍ",
+                prices: [{ name: "Estándar", price: 20 }],
+                img: "https://images.unsplash.com/photo-1512428559087-560fa5ceab42?auto=format&fit=crop&w=600&q=80"
+            },
+
+            // --- Asphodelaceae ---
+            {
+                id: 11,
+                icon: "🪴",
+                commonName: "Aloe Rosado / Pink Blush",
+                scientificName: "Aloe 'Pink Blush'",
+                category: "Suculentas y Cactus",
+                light: "Sol / Luz directa",
+                water: "Cada 7 a 10 días",
+                climate: "Cálido y seco",
+                petFriendly: false,
+                petText: "🚫 NO",
+                prices: [{ name: "Estándar", price: 8 }],
+                img: "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=600&q=80"
+            },
+            {
+                id: 12,
+                icon: "🪴",
+                commonName: "Aloe Copo de Nieve",
+                scientificName: "Aloe 'Snow Flake'",
+                category: "Suculentas y Cactus",
+                light: "Sol filtrado",
+                water: "Cada 7 a 10 días",
+                climate: "Cálido y seco",
+                petFriendly: false,
+                petText: "🚫 NO",
+                prices: [{ name: "Estándar", price: 10 }],
+                img: "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=600&q=80"
+            },
+
+            // --- Asparagaceae ---
+            {
+                id: 13,
+                icon: "🪴",
+                commonName: "Agave de la Reina Victoria",
+                scientificName: "Agave victoriae-reginae",
+                category: "Suculentas y Cactus",
+                light: "Pleno sol",
+                water: "Cada 10-14 días",
+                climate: "Árido / Cálido",
+                petFriendly: false,
+                petText: "🚫 NO",
+                prices: [
+                    { name: "Pequeño", price: 5 },
+                    { name: "Colección", price: 50 }
+                ],
+                img: "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=600&q=80"
+            },
+
+            // --- Cactaceae ---
+            {
+                id: 14,
+                icon: "🌵",
+                commonName: "Cactus Dedo de Dama",
+                scientificName: "Mammillaria elongata",
+                category: "Suculentas y Cactus",
+                light: "Pleno sol directo",
+                water: "Cada 10 días",
+                climate: "Cálido y seco",
+                petFriendly: false,
+                petText: "⚠️ Espinas",
+                prices: [
+                    { name: "Mediano", price: 3 },
+                    { name: "Grande", price: 5 }
+                ],
+                img: "https://images.unsplash.com/photo-1519336056116-9d78b2d85c95?auto=format&fit=crop&w=600&q=80"
+            },
+
+            // --- Crassulaceae ---
+            {
+                id: 15,
+                icon: "🪴",
+                commonName: "Paquiveria Híbrida",
+                scientificName: "Echeveria × Pachyveria",
+                category: "Suculentas y Cactus",
+                light: "Sol directo",
+                water: "1 vez/semana",
+                climate: "Templado a cálido",
+                petFriendly: true,
+                petText: "✅ SÍ",
+                prices: [{ name: "Estándar", price: 5 }],
+                img: "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=600&q=80"
+            },
+
+            // --- Cycadaceae ---
+            {
+                id: 16,
+                icon: "🌴",
+                commonName: "Cica / Palma Sagú",
+                scientificName: "Cycas revoluta",
+                category: "Palmeras",
+                light: "Sol / Sombra",
+                water: "1 vez/semana",
+                climate: "Tropical",
+                petFriendly: false,
+                petText: "🚫 NO",
+                prices: [
+                    { name: "15-20 cm", price: 15 },
+                    { name: "1.2m", price: 150 },
+                    { name: "XL 1.2m+", price: 200 }
+                ],
+                img: "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=600&q=80"
+            },
+
+            // --- Euphorbiaceae ---
+            {
+                id: 17,
+                icon: "🪴",
+                commonName: "Crotón",
+                scientificName: "Codiaeum variegatum",
+                category: "Follaje Tropical",
+                light: "Luz muy brillante",
+                water: "2 veces/semana",
+                climate: "20 °C a 32 °C",
+                petFriendly: false,
+                petText: "🚫 NO",
+                prices: [{ name: "Estándar", price: 8 }],
+                img: "https://images.unsplash.com/photo-1620121692029-d088224ddc74?auto=format&fit=crop&w=600&q=80"
+            },
+            {
+                id: 18,
+                icon: "🌺",
+                commonName: "Corona de Cristo",
+                scientificName: "Euphorbia milii",
+                category: "Con Flores",
+                light: "Pleno sol directo",
+                water: "1 vez/semana",
+                climate: "Cálido",
+                petFriendly: false,
+                petText: "🚫 NO",
+                prices: [
+                    { name: "Variedad Básica", price: 8 },
+                    { name: "Variedad Selección", price: 30 }
+                ],
+                img: "https://images.unsplash.com/photo-1593691509543-c55fb32e7355?auto=format&fit=crop&w=600&q=80"
+            },
+
+            // --- Malvaceae ---
+            {
+                id: 19,
+                icon: "🌺",
+                commonName: "Hibisco Marino Variegado",
+                scientificName: "Hibiscus tiliaceus 'Variegata'",
+                category: "Con Flores",
+                light: "Pleno sol directo",
+                water: "2 a 3 veces/sem",
+                climate: "Tropical costero",
+                petFriendly: true,
+                petText: "✅ SÍ",
+                prices: [
+                    { name: "Mediano", price: 15 },
+                    { name: "Grande", price: 20 },
+                    { name: "XL", price: 25 }
+                ],
+                img: "https://images.unsplash.com/photo-1593691509543-c55fb32e7355?auto=format&fit=crop&w=600&q=80"
+            },
+
+            // --- Nyctaginaceae ---
+            {
+                id: 20,
+                icon: "🌺",
+                commonName: "Buganvilla / Papelillo",
+                scientificName: "Bougainvillea spp.",
+                category: "Con Flores",
+                light: "Pleno sol directo",
+                water: "1 a 2 veces/sem",
+                climate: "Cálido y árido",
+                petFriendly: false,
+                petText: "⚠️ Espinas",
+                prices: [{ name: "Estándar", price: 10 }],
+                img: "https://images.unsplash.com/photo-1593691509543-c55fb32e7355?auto=format&fit=crop&w=600&q=80"
+            },
+
+            // --- Primulaceae ---
+            {
+                id: 21,
+                icon: "🌺",
+                commonName: "Ciclamen / Violeta de los Alpes",
+                scientificName: "Cyclamen persicum",
+                category: "Con Flores",
+                light: "Indirecta / Sombra",
+                water: "1 a 2 veces/sem",
+                climate: "12 °C a 20 °C",
+                petFriendly: false,
+                petText: "🚫 NO",
+                prices: [{ name: "Estándar", price: 5 }],
+                img: "https://images.unsplash.com/photo-1593691509543-c55fb32e7355?auto=format&fit=crop&w=600&q=80"
+            }
+        ];
+
+        // ==========================================================================
+        // ESTADO DE LA APLICACIÓN Y ELEMENTOS DEL DOM
+        // ==========================================================================
+        let currentFilter = 'all';
+        let selectedPlantForOrder = null;
+
+        const bentoGrid = document.getElementById('bentoGrid');
+        const searchInput = document.getElementById('searchInput');
+        const chips = document.querySelectorAll('.chip');
+        const quizLight = document.getElementById('quizLight');
+        const quizPet = document.getElementById('quizPet');
+
+        const checkoutModal = document.getElementById('checkoutModal');
+        const closeModalBtn = document.getElementById('closeModal');
+        const orderForm = document.getElementById('orderForm');
+
+        // ==========================================================================
+        // RENDERIZADO DE LAS TARJETAS BENTO GRID
+        // ==========================================================================
+        function renderGrid(data) {
+            bentoGrid.innerHTML = '';
+
+            if (data.length === 0) {
+                bentoGrid.innerHTML = `
+                    <div style="grid-column: 1 / -1; text-align: center; padding: 48px; color: var(--text-muted);">
+                        <h3>No se encontraron especies con esos criterios.</h3>
+                        <p>Prueba buscando con otro término o cambiando los filtros.</p>
+                    </div>
+                `;
+                return;
+            }
+
+            data.forEach(plant => {
+                const card = document.createElement('div');
+                card.className = 'bento-card';
+
+                // Renderizado dinámico del select de precios si tiene múltiples variantes
+                let priceHTML = '';
+                if (plant.prices.length > 1) {
+                    const options = plant.prices.map((p, idx) => `<option value="${idx}">${p.name} - S/ ${p.price}</option>`).join('');
+                    priceHTML = `
+                        <select class="variant-select" id="select-price-${plant.id}" onchange="updateCardPrice(${plant.id})">
+                            ${options}
+                        </select>
+                        <div class="price-row" style="margin-top:6px;">
+                            <span class="price-label">Precio:</span>
+                            <span class="price-val" id="price-display-${plant.id}">S/ ${plant.prices[0].price}</span>
+                        </div>
+                    `;
+                } else {
+                    priceHTML = `
+                        <div class="price-row">
+                            <span class="price-label">Precio:</span>
+                            <span class="price-val">S/ ${plant.prices[0].price}</span>
+                        </div>
+                    `;
+                }
+
+                card.innerHTML = `
+                    <div class="card-image-wrapper">
+                        <span class="badge-tag">Chanchamayo</span>
+                        <button class="btn-ar-sim" title="Escala Simulada">📏</button>
+                        <img src="${plant.img}" 
+                             alt="${plant.commonName}" 
+                             loading="lazy" 
+                             onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1485955900006-10f4d324d411?auto=format&fit=crop&w=600&q=80';">
+                    </div>
+                    <div class="card-body">
+                        <h3 class="plant-title">${plant.icon} ${plant.commonName}</h3>
+                        <p class="plant-scientific">${plant.scientificName}</p>
+                        
+                        <div class="spec-grid">
+                            <div class="spec-box" title="Luz">☀️ <span>${plant.light}</span></div>
+                            <div class="spec-box" title="Riego">🌧️ <span>${plant.water}</span></div>
+                            <div class="spec-box" title="Clima">🌡️ <span>${plant.climate}</span></div>
+                            <div class="spec-box" title="Mascotas">🐕 <span>${plant.petText}</span></div>
+                        </div>
+
+                        <div class="card-footer-action">
+                            ${priceHTML}
+                            <div class="btn-group-card">
+                                <button class="btn-card btn-buy" onclick="openCheckout(${plant.id})">Comprar</button>
+                                <button class="btn-card btn-quick-wa" onclick="sendDirectQuestion('${plant.commonName}')" title="Consulta Rápida">💬</button>
+                            </div>
+                        </div>
+                    </div>
+                `;
+
+                bentoGrid.appendChild(card);
+            });
+        }
+
+        // AGREGAR NUEVA PLANTA AQUÍ (Lógica JS preservada para futuras adiciones)
+
+        // Actualizar el precio visible al cambiar la variante
+        window.updateCardPrice = function(plantId) {
+            const plant = plantDatabase.find(p => p.id === plantId);
+            const select = document.getElementById(`select-price-${plantId}`);
+            const display = document.getElementById(`price-display-${plantId}`);
+            if (select && display) {
+                const selectedVariant = plant.prices[select.value];
+                display.innerText = `S/ ${selectedVariant.price}`;
+            }
+        };
+
+        // ==========================================================================
+        // FILTRADO Y BÚSQUEDA
+        // ==========================================================================
+        function filterPlants() {
+            const query = searchInput.value.toLowerCase().trim();
+            const lightVal = quizLight.value;
+            const petVal = quizPet.value;
+
+            const filtered = plantDatabase.filter(plant => {
+                const matchesSearch = plant.commonName.toLowerCase().includes(query) || 
+                                      plant.scientificName.toLowerCase().includes(query);
+
+                let matchesChip = true;
+                if (currentFilter === 'Pet Friendly') {
+                    matchesChip = plant.petFriendly === true;
+                } else if (currentFilter !== 'all') {
+                    matchesChip = plant.category === currentFilter;
+                }
+
+                let matchesQuizLight = true;
+                if (lightVal === 'Sombra') {
+                    matchesQuizLight = plant.light.toLowerCase().includes('indirecta') || plant.light.toLowerCase().includes('sombra') || plant.light.toLowerCase().includes('filtrado');
+                } else if (lightVal === 'Sol') {
+                    matchesQuizLight = plant.light.toLowerCase().includes('sol');
+                }
+
+                let matchesQuizPet = true;
+                if (petVal === 'yes') {
+                    matchesQuizPet = plant.petFriendly === true;
+                }
+
+                return matchesSearch && matchesChip && matchesQuizLight && matchesQuizPet;
+            });
+
+            renderGrid(filtered);
+        }
+
+        // Event Listeners
+        searchInput.addEventListener('input', filterPlants);
+        quizLight.addEventListener('change', filterPlants);
+        quizPet.addEventListener('change', filterPlants);
+
+        chips.forEach(chip => {
+            chip.addEventListener('click', () => {
+                chips.forEach(c => c.classList.remove('active'));
+                chip.classList.add('active');
+                currentFilter = chip.getAttribute('data-filter');
+                filterPlants();
+            });
+        });
+
+        // ==========================================================================
+        // MENSAJES Y CHECKOUT EXPRES VÍA WHATSAPP (encodeURIComponent)
+        // ==========================================================================
+        
+        // Consulta Rápida Directa
+        window.sendDirectQuestion = function(plantName) {
+            const phone = "51931014813";
+            const textMessage = `Hola, me gustaría adquirir plantas o la especie ${plantName}`;
+            const url = `https://wa.me/${phone}?text=${encodeURIComponent(textMessage)}`;
+            window.open(url, '_blank');
+        };
+
+        // Abrir Modal de Checkout
+        window.openCheckout = function(plantId) {
+            const plant = plantDatabase.find(p => p.id === plantId);
+            let selectedVariant = plant.prices[0];
+
+            // Verificar si hay select de variantes
+            const select = document.getElementById(`select-price-${plantId}`);
+            if (select) {
+                selectedVariant = plant.prices[select.value];
+            }
+
+            selectedPlantForOrder = {
+                commonName: plant.commonName,
+                scientificName: plant.scientificName,
+                variantName: selectedVariant.name,
+                price: selectedVariant.price
+            };
+
+            document.getElementById('modalPlantTitle').innerText = `${plant.icon} ${plant.commonName}`;
+            document.getElementById('modalPlantDetails').innerText = `Variante: ${selectedVariant.name} | Precio: S/ ${selectedVariant.price}.00`;
+
+            checkoutModal.classList.add('active');
+        };
+
+        // Cerrar Modal
+        closeModalBtn.addEventListener('click', () => {
+            checkoutModal.classList.remove('active');
+        });
+
+        // Enviar Formulario por WhatsApp
+        orderForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+
+            const clientName = document.getElementById('clientName').value.trim();
+            const clientAddress = document.getElementById('clientAddress').value.trim();
+            const paymentMethod = document.getElementById('paymentMethod').value;
+            const phone = "51931014813";
+
+            const message = 
+`🌱 *NUEVO PEDIDO - VIVERO RÍO COLORADO*
+
+📌 *Especie:* ${selectedPlantForOrder.commonName} (${selectedPlantForOrder.variantName})
+🧪 *Nombre Científico:* ${selectedPlantForOrder.scientificName}
+🏷️ *Precio:* S/ ${selectedPlantForOrder.price}
+👤 *Cliente:* ${clientName}
+📍 *Dirección de Entrega:* ${clientAddress}
+💳 *Método de Pago:* ${paymentMethod}
+
+Hola, me gustaría adquirir esta especie y coordinar la entrega.`;
+
+            const url = `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
+            window.open(url, '_blank');
+            checkoutModal.classList.remove('active');
+        });
+
+        // Carga Inicial
+        renderGrid(plantDatabase);
+    </script>
+</body>
+</html>
